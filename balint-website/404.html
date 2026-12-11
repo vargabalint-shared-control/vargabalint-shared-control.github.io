@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base href="/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<title>Page not found – Balint Varga</title>
+<meta name="description" content="Page not found.">
+<meta name="keywords" content="Balint Varga, Bálint Varga, Varga Bálint, KIT, Karlsruhe Institute of Technology, shared control, human-machine interaction, haptic shared control, teleoperation, differential games, surgical robotics, cooperative systems, control engineering">
+<meta name="author" content="Balint Varga">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://vargabalint-shared-control.github.io/404.html">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Balint Varga">
+<meta property="og:title" content="Page not found – Balint Varga">
+<meta property="og:description" content="Page not found.">
+<meta property="og:url" content="https://vargabalint-shared-control.github.io/404.html">
+<meta property="og:image" content="https://vargabalint-shared-control.github.io/assets/balint-varga.jpg">
+<meta property="profile:first_name" content="Balint">
+<meta property="profile:last_name" content="Varga">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/balint-varga.jpg">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="index.html">Balint Varga</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">About</a>
+      <a href="research.html">Research</a>
+      <a href="projects.html">Projects</a>
+      <a href="publications.html">Publications</a>
+      <a href="teaching.html">Teaching</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" title="Switch colour theme">Dark mode</button>
+    </nav>
+  </div>
+</header>
+<div class="layout single">
+  <main>
+    <h1>Page not found</h1>
+    <p>The page you are looking for does not exist. <a href="index.html">Return to the homepage</a>.</p>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="inner">
+    <span>&copy; 2026 Balint Varga</span>
+    <span><a href="imprint.html">Imprint &amp; Privacy</a></span>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('theme-toggle'); if(!b) return;
+  var root=document.documentElement;
+  function sync(){ var d=root.getAttribute('data-theme')==='dark';
+    b.setAttribute('aria-pressed', d ? 'true' : 'false');
+    b.textContent = d ? 'Light mode' : 'Dark mode'; }
+  b.addEventListener('click', function(){
+    var d=root.getAttribute('data-theme')==='dark';
+    if(d) root.removeAttribute('data-theme'); else root.setAttribute('data-theme','dark');
+    try{ localStorage.setItem('theme', d ? 'light' : 'dark'); }catch(e){}
+    sync(); });
+  sync();
+})();
+</script>
+</body>
+</html>

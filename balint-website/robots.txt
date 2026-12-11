@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vargabalint-shared-control.github.io/sitemap.xml

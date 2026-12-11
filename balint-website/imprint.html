@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<title>Imprint & Privacy – Balint Varga</title>
+<meta name="description" content="Imprint and privacy information for the personal website of Balint Varga.">
+<meta name="keywords" content="Balint Varga, Bálint Varga, Varga Bálint, KIT, Karlsruhe Institute of Technology, shared control, human-machine interaction, haptic shared control, teleoperation, differential games, surgical robotics, cooperative systems, control engineering">
+<meta name="author" content="Balint Varga">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://vargabalint-shared-control.github.io/imprint.html">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Balint Varga">
+<meta property="og:title" content="Imprint & Privacy – Balint Varga">
+<meta property="og:description" content="Imprint and privacy information for the personal website of Balint Varga.">
+<meta property="og:url" content="https://vargabalint-shared-control.github.io/imprint.html">
+<meta property="og:image" content="https://vargabalint-shared-control.github.io/assets/balint-varga.jpg">
+<meta property="profile:first_name" content="Balint">
+<meta property="profile:last_name" content="Varga">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/balint-varga.jpg">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Balint Varga", "item": "https://vargabalint-shared-control.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Imprint", "item": "https://vargabalint-shared-control.github.io/imprint.html"}]}</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="index.html">Balint Varga</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">About</a>
+      <a href="research.html">Research</a>
+      <a href="projects.html">Projects</a>
+      <a href="publications.html">Publications</a>
+      <a href="teaching.html">Teaching</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" title="Switch colour theme">Dark mode</button>
+    </nav>
+  </div>
+</header>
+<div class="layout single">
+  <main>
+    <h1>Imprint &amp; Privacy</h1>
+    <h2>Responsible for content</h2>
+    <p>Dr.-Ing. Balint Varga<br>Karlsruhe Institute of Technology (KIT), Institute of Control Systems<br>Kaiserstraße 12, 76131 Karlsruhe, Germany<br>Email: <a href="mailto:balint.varga2@kit.edu">balint.varga2@kit.edu</a></p>
+    <p>This is a private website. Its content represents my own views and is not an official publication of KIT.</p>
+
+    <h2>Privacy</h2>
+    <p>This website does not use cookies, analytics, tracking or externally loaded fonts or scripts. If you choose a colour theme, that choice is stored only in your own browser.</p>
+    <p>The site is hosted on GitHub Pages (GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA). When you visit, GitHub may process technical data such as your IP address to deliver the site and keep it secure. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for details. If you contact me by email, your data is used only to answer your enquiry.</p>
+    <p>External links, for example to Google Scholar or LinkedIn, lead to third-party sites, which have their own privacy policies.</p>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="inner">
+    <span>&copy; 2026 Balint Varga</span>
+    <span><a href="imprint.html">Imprint &amp; Privacy</a></span>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('theme-toggle'); if(!b) return;
+  var root=document.documentElement;
+  function sync(){ var d=root.getAttribute('data-theme')==='dark';
+    b.setAttribute('aria-pressed', d ? 'true' : 'false');
+    b.textContent = d ? 'Light mode' : 'Dark mode'; }
+  b.addEventListener('click', function(){
+    var d=root.getAttribute('data-theme')==='dark';
+    if(d) root.removeAttribute('data-theme'); else root.setAttribute('data-theme','dark');
+    try{ localStorage.setItem('theme', d ? 'light' : 'dark'); }catch(e){}
+    sync(); });
+  sync();
+})();
+</script>
+</body>
+</html>
